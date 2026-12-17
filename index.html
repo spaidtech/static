@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NexusFlow — Autonomous workflow orchestration and real-time operational automation for modern engineering and revenue teams.">
+  <meta name="theme-color" content="#4f46e5">
+  <title>NexusFlow — Autonomous Workflow Orchestration Platform</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="NexusFlow Home">
+        <img src="assets/logo.svg" alt="" width="34" height="34" class="brand-logo">
+        <span class="brand-name">NexusFlow</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#showcase" class="nav-link">Showcase</a>
+        <a href="#stats" class="nav-link">Scale</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#testimonials" class="nav-link">Customers</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-ghost btn-sm">Book Demo</a>
+        <a href="#pricing" class="btn btn-primary btn-sm">Get Started</a>
+      </div>
+
+      <button
+        type="button"
+        class="mobile-menu-toggle"
+        id="mobile-menu-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        aria-label="Open navigation menu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <nav class="container mobile-nav-links" aria-label="Mobile Navigation">
+        <a href="#features" class="mobile-nav-link">Features</a>
+        <a href="#showcase" class="mobile-nav-link">Showcase</a>
+        <a href="#stats" class="mobile-nav-link">Scale</a>
+        <a href="#pricing" class="mobile-nav-link">Pricing</a>
+        <a href="#testimonials" class="mobile-nav-link">Customers</a>
+        <a href="#faq" class="mobile-nav-link">FAQ</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+        <div class="mobile-nav-ctas">
+          <a href="#contact" class="btn btn-outline btn-full">Book Demo</a>
+          <a href="#pricing" class="btn btn-primary btn-full">Get Started</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="announcement-pill">
+            <span class="pill-dot" aria-hidden="true"></span>
+            <span>NexusFlow v3.4 &mdash; Sub-50ms Edge Execution</span>
+          </div>
+          <h1 class="hero-title">
+            Orchestrate complex workflows with <span class="text-gradient">zero operational drag</span>
+          </h1>
+          <p class="hero-description">
+            Unify webhooks, scheduled pipelines, and human approvals in one deterministic automation engine. Built for teams that ship fast without sacrificing observability or compliance.
+          </p>
+          <div class="hero-ctas">
+            <a href="#pricing" class="btn btn-primary btn-lg">Start Free Trial</a>
+            <a href="#showcase" class="btn btn-outline btn-lg">Explore Live Showcase</a>
+          </div>
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M16.25 5.625L8.125 13.75L3.75 9.375" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>SOC 2 Type II verified</span>
+            </div>
+            <div class="highlight-item">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M16.25 5.625L8.125 13.75L3.75 9.375" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>14-day full-feature trial</span>
+            </div>
+            <div class="highlight-item">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M16.25 5.625L8.125 13.75L3.75 9.375" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>Deploy in under 5 minutes</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero CSS & UI Illustration -->
+        <div class="hero-visual" aria-label="Interactive NexusFlow workflow preview">
+          <div class="preview-window">
+            <div class="window-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="window-title">prod-order-sync.flow</span>
+              <span class="status-badge status-live">Live</span>
+            </div>
+
+            <div class="window-body">
+              <div class="flow-chain">
+                <div class="flow-node node-trigger">
+                  <div class="node-header">
+                    <span class="node-type">Webhook Trigger</span>
+                    <span class="node-latency">12ms</span>
+                  </div>
+                  <p class="node-name">stripe.invoice.paid</p>
+                </div>
+
+                <div class="flow-connector" aria-hidden="true">
+                  <span class="connector-pulse"></span>
+                </div>
+
+                <div class="flow-branch">
+                  <div class="flow-node node-action">
+                    <div class="node-header">
+                      <span class="node-type">Enrich &amp; Transform</span>
+                      <span class="node-latency">19ms</span>
+                    </div>
+                    <p class="node-name">Sync CRM Account Tier</p>
+                  </div>
+                  <div class="flow-node node-action">
+                    <div class="node-header">
+                      <span class="node-type">Provisioning</span>
+                      <span class="node-latency">24ms</span>
+                    </div>
+                    <p class="node-name">Issue Workspace Quota</p>
+                  </div>
+                </div>
+
+                <div class="flow-connector" aria-hidden="true">
+                  <span class="connector-pulse"></span>
+                </div>
+
+                <div class="flow-node node-success">
+                  <div class="node-header">
+                    <span class="node-type">Audit Committed</span>
+                    <span class="node-latency">99.99%</span>
+                  </div>
+                  <p class="node-name">Dispatch Slack &amp; Ledger Event</p>
+                </div>
+              </div>
+
+              <div class="mini-metrics-row">
+                <div class="mini-metric">
+                  <span class="mini-label">Throughput</span>
+                  <strong class="mini-value">14,280 / min</strong>
+                </div>
+                <div class="mini-metric">
+                  <span class="mini-label">Error Rate</span>
+                  <strong class="mini-value mini-good">0.01%</strong>
+                </div>
+                <div class="mini-metric">
+                  <span class="mini-label">Active Workers</span>
+                  <strong class="mini-value">32 nodes</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trusted Teams Strip -->
+      <div class="container trusted-strip">
+        <p class="trusted-label">Trusted by fast-moving infrastructure and operations teams</p>
+        <div class="trusted-logos" aria-label="Customer organizations">
+          <span class="logo-wordmark">VERDANT CLOUD</span>
+          <span class="logo-wordmark">KINETIC LABS</span>
+          <span class="logo-wordmark">NORTHSTAR PAY</span>
+          <span class="logo-wordmark">STRATA OPS</span>
+          <span class="logo-wordmark">MERIDIAN AI</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section (6+ features) -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Capabilities</span>
+          <h2 class="section-title">Everything required to run mission-critical automation</h2>
+          <p class="section-subtitle">
+            Replace fragile cron scripts and scattered glue code with a unified platform engineered for durability, speed, and visibility.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="3" width="7" height="7" rx="2" stroke="currentColor" stroke-width="2"/>
+                <rect x="14" y="3" width="7" height="7" rx="2" stroke="currentColor" stroke-width="2"/>
+                <rect x="8.5" y="14" width="7" height="7" rx="2" stroke="currentColor" stroke-width="2"/>
+                <path d="M6.5 10V12C6.5 12.8284 7.17157 13.5 8 13.5H16C16.8284 13.5 17.5 12.8284 17.5 12V10" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Visual DAG Composer</h3>
+            <p class="feature-text">
+              Design branching workflows with parallel fan-out, conditional routing, and schema validation in a responsive canvas synced directly with YAML.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M13 2L4 14H12L11 22L20 10H12L13 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Sub-50ms Event Triggers</h3>
+            <p class="feature-text">
+              Ingest webhooks, queue messages, and database CDC streams globally with automatic signature verification and burst buffering.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M3 12A9 9 0 1 0 9 3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M3 5V12H10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Deterministic Retries</h3>
+            <p class="feature-text">
+              Configure exponential backoff, idempotency keys, and dead-letter replay queues so transient upstream outages never lose a single event.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <rect x="4" y="11" width="16" height="10" rx="2" stroke="currentColor" stroke-width="2"/>
+                <path d="M8 11V7A4 4 0 0 1 16 7V11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Zero-Trust Secret Vault</h3>
+            <p class="feature-text">
+              Scoped API credentials and OAuth tokens are encrypted at rest with per-environment rotation and automatic redaction in execution logs.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M3 3V21H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M7 15L11.5 10.5L15 14L20 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Real-Time Observability</h3>
+            <p class="feature-text">
+              Inspect step-by-step payload diffs, flamegraphs, and OpenTelemetry traces in real time with instant Slack or PagerDuty alerts.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <circle cx="6" cy="6" r="3" stroke="currentColor" stroke-width="2"/>
+                <circle cx="18" cy="18" r="3" stroke="currentColor" stroke-width="2"/>
+                <path d="M8.5 7.5L15.5 16.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="18" cy="6" r="3" stroke="currentColor" stroke-width="2"/>
+                <path d="M18 9V15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">GitOps Versioning</h3>
+            <p class="feature-text">
+              Review workflow changes via pull requests, promote tested releases across staging and production, and roll back in one click.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Showcase Section -->
+    <section class="section section-dark" id="showcase">
+      <div class="container">
+        <div class="section-header section-header-light">
+          <span class="section-eyebrow">Product Showcase</span>
+          <h2 class="section-title">Inspect every layer from code to execution</h2>
+          <p class="section-subtitle">
+            Switch views below to see how NexusFlow combines visual orchestration, live execution telemetry, and policy guardrails.
+          </p>
+        </div>
+
+        <div class="showcase-shell">
+          <div class="showcase-tabs" role="tablist" aria-label="Product views">
+            <button
+              type="button"
+              class="showcase-tab is-active"
+              role="tab"
+              aria-selected="true"
+              aria-controls="panel-studio"
+              id="tab-studio"
+              data-tab="studio"
+            >
+              Workflow Studio
+            </button>
+            <button
+              type="button"
+              class="showcase-tab"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-telemetry"
+              id="tab-telemetry"
+              data-tab="telemetry"
+            >
+              Live Telemetry
+            </button>
+            <button
+              type="button"
+              class="showcase-tab"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-architecture"
+              id="tab-architecture"
+              data-tab="architecture"
+            >
+              Architecture &amp; Policy
+            </button>
+          </div>
+
+          <div class="showcase-panels">
+            <!-- Tab 1: Interactive Workflow Studio -->
+            <div class="showcase-panel is-active" role="tabpanel" id="panel-studio" aria-labelledby="tab-studio">
+              <div class="studio-grid">
+                <div class="studio-pipeline">
+                  <div class="studio-toolbar">
+                    <div>
+                      <h3 class="panel-heading">Customer Onboarding Pipeline</h3>
+                      <p class="panel-caption">Click "Run Test Flow" to simulate live execution across steps.</p>
+                    </div>
+                    <button type="button" class="btn btn-primary btn-sm" id="run-flow-btn">
+                      Run Test Flow
+                    </button>
+                  </div>
+
+                  <ol class="pipeline-steps" id="pipeline-steps">
+                    <li class="pipeline-step" data-step="0">
+                      <span class="step-badge">1</span>
+                      <div class="step-info">
+                        <strong>Validate Signup Payload</strong>
+                        <span>Schema check &amp; domain verification</span>
+                      </div>
+                      <span class="step-status" data-status>Ready</span>
+                    </li>
+                    <li class="pipeline-step" data-step="1">
+                      <span class="step-badge">2</span>
+                      <div class="step-info">
+                        <strong>Provision Tenant Workspace</strong>
+                        <span>Allocate isolated namespace &amp; API key</span>
+                      </div>
+                      <span class="step-status" data-status>Ready</span>
+                    </li>
+                    <li class="pipeline-step" data-step="2">
+                      <span class="step-badge">3</span>
+                      <div class="step-info">
+                        <strong>Sync CRM &amp; Billing Profile</strong>
+                        <span>Update HubSpot deal stage &amp; meter</span>
+                      </div>
+                      <span class="step-status" data-status>Ready</span>
+                    </li>
+                    <li class="pipeline-step" data-step="3">
+                      <span class="step-badge">4</span>
+                      <div class="step-info">
+                        <strong>Send Welcome Digest</strong>
+                        <span>Dispatch transactional email &amp; Slack ping</span>
+                      </div>
+                      <span class="step-status" data-status>Ready</span>
+                    </li>
+                  </ol>
+                </div>
+
+                <div class="studio-code">
+                  <div class="code-header">
+                    <span>nexusflow.yaml</span>
+                    <span class="code-tag" id="flow-run-summary">Idle &bull; Ready to simulate</span>
+                  </div>
+                  <pre class="code-block"><code>workflow: customer-onboarding
+trigger:
+  type: webhook
+  source: auth.user.verified
+retry_policy:
+  max_attempts: 4
+  backoff: exponential
+steps:
+  - id: validate_payload
+    uses: nexus/schema@v2
+  - id: provision_tenant
+    needs: validate_payload
+    timeout: 5s
+  - id: sync_crm_billing
+    needs: provision_tenant
+    parallel: true
+  - id: welcome_digest
+    needs: sync_crm_billing</code></pre>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab 2: Live Telemetry -->
+            <div class="showcase-panel" role="tabpanel" id="panel-telemetry" aria-labelledby="tab-telemetry" hidden>
+              <div class="telemetry-grid">
+                <div class="telemetry-cards">
+                  <div class="telemetry-stat">
+                    <span class="telemetry-label">p50 Execution Latency</span>
+                    <strong class="telemetry-val">42 ms</strong>
+                    <span class="telemetry-delta positive">-14% vs last week</span>
+                  </div>
+                  <div class="telemetry-stat">
+                    <span class="telemetry-label">Successful Runs (24h)</span>
+                    <strong class="telemetry-val">1,492,810</strong>
+                    <span class="telemetry-delta positive">99.98% completion</span>
+                  </div>
+                  <div class="telemetry-stat">
+                    <span class="telemetry-label">Auto-Recovered Retries</span>
+                    <strong class="telemetry-val">318</strong>
+                    <span class="telemetry-delta neutral">0 dropped events</span>
+                  </div>
+                </div>
+
+                <div class="telemetry-bars" aria-label="Hourly execution volume distribution">
+                  <div class="bars-header">
+                    <h3 class="panel-heading">24-Hour Execution Throughput</h3>
+                    <span class="panel-caption">Healthy across us-east, eu-central, ap-south</span>
+                  </div>
+                  <div class="bar-chart">
+                    <div class="bar-col"><span style="--h: 48%"></span><label>00h</label></div>
+                    <div class="bar-col"><span style="--h: 42%"></span><label>03h</label></div>
+                    <div class="bar-col"><span style="--h: 58%"></span><label>06h</label></div>
+                    <div class="bar-col"><span style="--h: 76%"></span><label>09h</label></div>
+                    <div class="bar-col"><span style="--h: 92%"></span><label>12h</label></div>
+                    <div class="bar-col"><span style="--h: 88%"></span><label>15h</label></div>
+                    <div class="bar-col"><span style="--h: 79%"></span><label>18h</label></div>
+                    <div class="bar-col"><span style="--h: 64%"></span><label>21h</label></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab 3: Architecture & Policy -->
+            <div class="showcase-panel" role="tabpanel" id="panel-architecture" aria-labelledby="tab-architecture" hidden>
+              <div class="architecture-grid">
+                <div class="architecture-media">
+                  <img
+                    src="assets/architecture-diagram.svg"
+                    alt="NexusFlow distributed routing and verification architecture diagram"
+                    class="architecture-img"
+                    width="560"
+                    height="360"
+                  >
+                </div>
+                <div class="architecture-details">
+                  <h3 class="panel-heading">Isolated execution with built-in compliance</h3>
+                  <p class="panel-caption">
+                    Every workflow runs inside ephemeral worker sandboxes with signed audit trails, role-based approval gates, and zero shared state between tenants.
+                  </p>
+                  <ul class="architecture-list">
+                    <li>End-to-end HMAC payload signatures and mTLS worker links</li>
+                    <li>Human-in-the-loop approval pauses for high-risk mutations</li>
+                    <li>Immutable 365-day execution logs exportable to S3 or SIEM</li>
+                  </ul>
+                  <a href="#contact" class="btn btn-primary btn-sm">Request Security Whitepaper</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="section stats-section" id="stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card reveal">
+            <strong class="stat-number" data-target="99.99" data-decimals="2" data-suffix="%">99.99%</strong>
+            <span class="stat-label">Guaranteed Uptime SLA</span>
+            <p class="stat-desc">Multi-region active-active failover with zero scheduled downtime.</p>
+          </div>
+          <div class="stat-card reveal">
+            <strong class="stat-number" data-target="42" data-decimals="0" data-suffix="ms">42ms</strong>
+            <span class="stat-label">Median Trigger Latency</span>
+            <p class="stat-desc">Edge webhook ingestion routed directly to warm worker pools.</p>
+          </div>
+          <div class="stat-card reveal">
+            <strong class="stat-number" data-target="18.4" data-decimals="1" data-suffix="M+">18.4M+</strong>
+            <span class="stat-label">Daily Workflows Executed</span>
+            <p class="stat-desc">Powering billing, provisioning, and incident response pipelines.</p>
+          </div>
+          <div class="stat-card reveal">
+            <strong class="stat-number" data-target="3.8" data-decimals="1" data-suffix="x">3.8x</strong>
+            <span class="stat-label">Faster Incident Recovery</span>
+            <p class="stat-desc">Automated runbooks cut mean-time-to-resolution across ops teams.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section section-muted" id="pricing">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Pricing</span>
+          <h2 class="section-title">Predictable plans that scale with your workload</h2>
+          <p class="section-subtitle">
+            Start free for 14 days. No credit card required, and you can switch tiers or cancel anytime.
+          </p>
+
+          <div class="billing-toggle" role="group" aria-label="Billing interval">
+            <span class="billing-label is-selected" data-billing-label="monthly">Monthly</span>
+            <button
+              type="button"
+              class="toggle-switch"
+              id="billing-toggle-btn"
+              role="switch"
+              aria-checked="false"
+              aria-label="Toggle annual billing for 20% discount"
+            >
+              <span class="toggle-knob"></span>
+            </button>
+            <span class="billing-label" data-billing-label="annual">
+              Annual <span class="save-badge">Save 20%</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Plan 1: Starter -->
+          <article class="pricing-card reveal">
+            <div class="pricing-head">
+              <h3 class="plan-name">Starter</h3>
+              <p class="plan-tagline">For small teams automating core operational flows.</p>
+            </div>
+            <div class="plan-price">
+              <span class="currency">$</span>
+              <strong class="price-amount" data-monthly="29" data-annual="23">29</strong>
+              <span class="price-period">/ month</span>
+            </div>
+            <ul class="plan-features">
+              <li>Up to 50,000 workflow runs / month</li>
+              <li>5 team members &amp; RBAC basics</li>
+              <li>14-day execution log retention</li>
+              <li>40+ prebuilt webhook connectors</li>
+              <li>Email &amp; community support</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-full select-plan-btn" data-plan="Starter">
+              Start with Starter
+            </a>
+          </article>
+
+          <!-- Plan 2: Growth (Popular) -->
+          <article class="pricing-card pricing-featured reveal">
+            <div class="popular-badge">Most Popular</div>
+            <div class="pricing-head">
+              <h3 class="plan-name">Growth</h3>
+              <p class="plan-tagline">For scaling SaaS teams needing high throughput &amp; GitOps.</p>
+            </div>
+            <div class="plan-price">
+              <span class="currency">$</span>
+              <strong class="price-amount" data-monthly="79" data-annual="63">79</strong>
+              <span class="price-period">/ month</span>
+            </div>
+            <ul class="plan-features">
+              <li>Up to 500,000 workflow runs / month</li>
+              <li>Unlimited team members &amp; approval gates</li>
+              <li>90-day log retention &amp; OpenTelemetry export</li>
+              <li>Git-backed workflow versioning</li>
+              <li>Priority chat &amp; 4-hour SLA support</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-full select-plan-btn" data-plan="Growth">
+              Start Growth Trial
+            </a>
+          </article>
+
+          <!-- Plan 3: Enterprise -->
+          <article class="pricing-card reveal">
+            <div class="pricing-head">
+              <h3 class="plan-name">Enterprise</h3>
+              <p class="plan-tagline">For organizations requiring dedicated clusters &amp; compliance.</p>
+            </div>
+            <div class="plan-price">
+              <span class="currency">$</span>
+              <strong class="price-amount" data-monthly="249" data-annual="199">249</strong>
+              <span class="price-period">/ month</span>
+            </div>
+            <ul class="plan-features">
+              <li>5M+ workflow runs &amp; custom concurrency</li>
+              <li>SAML SSO, SCIM &amp; custom RBAC policies</li>
+              <li>365-day immutable audit archive</li>
+              <li>Dedicated VPC / self-hosted runners</li>
+              <li>24/7 dedicated solutions engineer</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-full select-plan-btn" data-plan="Enterprise">
+              Talk to Enterprise Sales
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Customer Stories</span>
+          <h2 class="section-title">Loved by engineering and RevOps leaders</h2>
+          <p class="section-subtitle">
+            See how high-growth teams replace brittle internal scripts with NexusFlow.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card reveal">
+            <div class="rating-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-quote">
+              &ldquo;We retired 19 separate Lambda cron jobs in a single afternoon. NexusFlow&rsquo;s replay queue saved us during a major payment gateway outage last quarter.&rdquo;
+            </p>
+            <footer class="testimonial-author">
+              <div class="author-avatar avatar-indigo" aria-hidden="true">ER</div>
+              <div>
+                <cite class="author-name">Elena Rostova</cite>
+                <span class="author-role">VP of Platform, Verdant Cloud</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal">
+            <div class="rating-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-quote">
+              &ldquo;Having Git-reviewed YAML paired with a visual debugger meant our RevOps and backend engineers finally speak the same language.&rdquo;
+            </p>
+            <footer class="testimonial-author">
+              <div class="author-avatar avatar-cyan" aria-hidden="true">MK</div>
+              <div>
+                <cite class="author-name">Marcus Kim</cite>
+                <span class="author-role">Head of Operations, Northstar Pay</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal">
+            <div class="rating-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="testimonial-quote">
+              &ldquo;Our enterprise security review cleared NexusFlow in four days. Automatic log redaction and scoped secrets checked every compliance box.&rdquo;
+            </p>
+            <footer class="testimonial-author">
+              <div class="author-avatar avatar-emerald" aria-hidden="true">AP</div>
+              <div>
+                <cite class="author-name">Ananya Patel</cite>
+                <span class="author-role">CISO, Meridian AI</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-muted" id="faq">
+      <div class="container container-narrow">
+        <div class="section-header">
+          <span class="section-eyebrow">FAQ</span>
+          <h2 class="section-title">Frequently asked questions</h2>
+          <p class="section-subtitle">
+            Quick answers on deployment, security, pricing, and migrating existing automations.
+          </p>
+        </div>
+
+        <div class="faq-list" id="faq-accordion">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="true" aria-controls="faq-answer-1" id="faq-btn-1">
+              <span>How long does it take to migrate from cron jobs or Zapier?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" id="faq-answer-1" role="region" aria-labelledby="faq-btn-1">
+              <div class="faq-answer-inner">
+                <p>
+                  Most teams import their first production workflow in under 15 minutes. NexusFlow provides ready-made webhook adapters, JSON schema mappers, and a CLI importer for standard YAML and cron schedules.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-2" id="faq-btn-2">
+              <span>Can we run NexusFlow workers inside our own VPC?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" id="faq-answer-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              <div class="faq-answer-inner">
+                <p>
+                  Yes. Enterprise plans include lightweight self-hosted worker containers that connect outbound over mTLS to the NexusFlow control plane, keeping sensitive internal payloads inside your private network.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-3" id="faq-btn-3">
+              <span>What happens if we exceed our monthly workflow run limit?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" id="faq-answer-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              <div class="faq-answer-inner">
+                <p>
+                  We never hard-stop production traffic without warning. You receive alerts at 80% and 100% usage, with a 7-day grace buffer so you can upgrade tiers or enable automatic burst packs cleanly.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-4" id="faq-btn-4">
+              <span>How are API keys and webhook secrets protected?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" id="faq-answer-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              <div class="faq-answer-inner">
+                <p>
+                  All secrets are encrypted with envelope encryption (AES-256-GCM) using hardware-backed keys. Secret values are injected only into the step runtime in memory and are automatically masked in all logs and traces.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-5" id="faq-btn-5">
+              <span>Does NexusFlow support human approval steps?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" id="faq-answer-5" role="region" aria-labelledby="faq-btn-5" hidden>
+              <div class="faq-answer-inner">
+                <p>
+                  Yes. Growth and Enterprise tiers include native approval gates that pause workflow execution and send interactive approve/reject prompts to Slack, Microsoft Teams, or email with configurable timeouts.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-6" id="faq-btn-6">
+              <span>Can I switch between monthly and annual billing later?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" id="faq-answer-6" role="region" aria-labelledby="faq-btn-6" hidden>
+              <div class="faq-answer-inner">
+                <p>
+                  Absolutely. You can upgrade, downgrade, or switch to annual billing directly from your workspace settings at any time, with unused time automatically prorated.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info">
+            <span class="section-eyebrow">Get in Touch</span>
+            <h2 class="section-title">Ready to streamline your operations?</h2>
+            <p class="contact-copy">
+              Tell us about your current workflow volume or request a tailored architecture walkthrough with a NexusFlow solutions engineer.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-detail-card">
+                <strong>Sales &amp; Demos</strong>
+                <span>hello@nexusflow.example</span>
+              </div>
+              <div class="contact-detail-card">
+                <strong>Response Time</strong>
+                <span>Under 4 business hours</span>
+              </div>
+              <div class="contact-detail-card">
+                <strong>Global Regions</strong>
+                <span>US East &bull; EU Central &bull; AP South</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="contact-name">Full Name <span class="required">*</span></label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    placeholder="Alex Morgan"
+                    autocomplete="name"
+                    required
+                    aria-describedby="error-name"
+                  >
+                  <span class="field-error" id="error-name" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-email">Work Email <span class="required">*</span></label>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    placeholder="alex@company.com"
+                    autocomplete="email"
+                    required
+                    aria-describedby="error-email"
+                  >
+                  <span class="field-error" id="error-email" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="contact-company">Company</label>
+                  <input
+                    type="text"
+                    id="contact-company"
+                    name="company"
+                    placeholder="Acme Corp"
+                    autocomplete="organization"
+                    aria-describedby="error-company"
+                  >
+                  <span class="field-error" id="error-company" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-plan">Plan Interest <span class="required">*</span></label>
+                  <select id="contact-plan" name="plan" required aria-describedby="error-plan">
+                    <option value="">Select a plan...</option>
+                    <option value="Starter">Starter ($29/mo)</option>
+                    <option value="Growth">Growth ($79/mo)</option>
+                    <option value="Enterprise">Enterprise ($249/mo)</option>
+                    <option value="Custom">Custom Architecture</option>
+                  </select>
+                  <span class="field-error" id="error-plan" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-message">How can we help? <span class="required">*</span></label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="4"
+                  placeholder="Share your workflow volume, key integrations, or timeline..."
+                  required
+                  aria-describedby="error-message"
+                ></textarea>
+                <span class="field-error" id="error-message" role="alert"></span>
+              </div>
+
+              <div class="form-field form-checkbox-field">
+                <label class="checkbox-label" for="contact-consent">
+                  <input
+                    type="checkbox"
+                    id="contact-consent"
+                    name="consent"
+                    required
+                    aria-describedby="error-consent"
+                  >
+                  <span>I agree to receive a response regarding my NexusFlow inquiry.</span>
+                </label>
+                <span class="field-error" id="error-consent" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-full">
+                Send Inquiry
+              </button>
+            </form>
+
+            <div class="form-success" id="form-success" hidden>
+              <div class="success-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3>Inquiry validated and queued</h3>
+              <p id="form-success-summary">
+                Thank you! Your message has been validated on the client side.
+              </p>
+              <button type="button" class="btn btn-outline btn-sm" id="reset-form-btn">
+                Submit Another Inquiry
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand brand-light">
+            <img src="assets/logo.svg" alt="" width="32" height="32" class="brand-logo">
+            <span class="brand-name">NexusFlow</span>
+          </a>
+          <p class="footer-tagline">
+            Deterministic workflow orchestration and real-time operational automation for modern teams.
+          </p>
+          <div class="system-status">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>All 32 regions operational</span>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#showcase">Workflow Studio</a></li>
+            <li><a href="#stats">Performance</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#showcase">Architecture Overview</a></li>
+            <li><a href="#testimonials">Customer Stories</a></li>
+            <li><a href="#faq">Documentation &amp; FAQ</a></li>
+            <li><a href="#contact">Request Walkthrough</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul>
+            <li><button type="button" class="footer-modal-link" data-modal="privacy">Privacy Policy</button></li>
+            <li><button type="button" class="footer-modal-link" data-modal="terms">Terms of Service</button></li>
+            <li><button type="button" class="footer-modal-link" data-modal="security">Security &amp; SOC 2</button></li>
+            <li><a href="#contact">Contact Team</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> NexusFlow Inc. Static deployment demo for DockPilot.</p>
+        <a href="#top" class="back-to-top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible Legal / Info Modal -->
+  <div class="modal-backdrop" id="info-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modal-title">Information</h3>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close dialog">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary btn-sm" id="modal-ok">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
